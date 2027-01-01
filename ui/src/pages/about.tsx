@@ -16,7 +16,7 @@ const APP_VERSION = __APP_VERSION__
 export function AboutPage() {
   const { i18n, snapshot, commit, run, busy, toast, update, checkUpdate } = useStore()
   const { t } = i18n
-  const [termsLang, setTermsLang] = React.useState<"en" | "ja" | "pl">(snapshot.settings.ui_lang === "ja" ? "ja" : snapshot.settings.ui_lang === "pl" ? "pl" : "en")
+  const [termsLang, setTermsLang] = React.useState<"en" | "pl">(snapshot.settings.ui_lang === "pl" ? "pl" : snapshot.settings.ui_lang === "en" | "pl")
   const [terms, setTerms] = React.useState("")
   const [log, setLog] = React.useState("")
   const [logLoaded, setLogLoaded] = React.useState(false)
