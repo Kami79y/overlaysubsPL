@@ -16,7 +16,7 @@ const APP_VERSION = __APP_VERSION__
 export function AboutPage() {
   const { i18n, snapshot, commit, run, busy, toast, update, checkUpdate } = useStore()
   const { t } = i18n
-  const [termsLang, setTermsLang] = React.useState<"en" | "pl">(snapshot.settings.ui_lang === "pl" ? "pl" : snapshot.settings.ui_lang === "en" | "pl")
+  const [termsLang, setTermsLang] = React.useState<"en" | "pl">(snapshot.settings.ui_lang === "pl" ? "pl" : "en")
   const [terms, setTerms] = React.useState("")
   const [log, setLog] = React.useState("")
   const [logLoaded, setLogLoaded] = React.useState(false)
@@ -171,16 +171,15 @@ export function AboutPage() {
             </pre>
           </Disclosure>
 
-          <Disclosure title={t("terms")} summary={termsLang === "ja" ? "日本語" : termsLang === "pl" ? "Polski" : "English"}>
+          <Disclosure title={t("terms")} summary={termsLang === "pl" ? "Polski" : "English"}>
             <div className="flex justify-end border-b border-border/60 py-2.5">
               <Segmented
                 ariaLabel={t("language")}
                 value={termsLang}
                 onChange={setTermsLang}
                 options={[
-                  { value: "en", label: "English" },
-                  { value: "ja", label: "日本語" },
-                  { value: "pl", label: "Polski" },
+                   { value: "en", label: "English" },
+                   { value: "pl", label: "Polski" },
                 ]}
               />
             </div>
