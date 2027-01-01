@@ -1,3 +1,4 @@
+/** @jsxRuntime classic */
 import * as React from "react"
 import { Copy, ExternalLink, FileDown, RefreshCw, Star } from "lucide-react"
 import { Button } from "@/components/ui/button"
@@ -11,12 +12,20 @@ import { invoke } from "@/lib/bridge"
 import { modelById } from "@/lib/setup"
 import { save as saveDialog } from "@tauri-apps/plugin-dialog"
 
+declare global {
+  namespace JSX {
+    interface IntrinsicElements {
+      [elementName: string]: any
+    }
+  }
+}
+
 const APP_VERSION = __APP_VERSION__
 
 export function AboutPage() {
   const { i18n, snapshot, commit, run, busy, toast, update, checkUpdate } = useStore()
   const { t } = i18n
-  const [lang, setLang] = React.useState<"en" | "ja" | "pl">(snapshot.settings.ui_lang === "pl"? "pl" : snapshot.settings.ui_lang === "ja" ? "ja" : "en")
+  const [termsLang, setTermsLang] = React.useState<"en" | "ja" | "pl">(snapshot.settings.ui_lang === "pl" ? "pl" : snapshot.settings.ui_lang === "ja" ? "ja" : "en")
   const [terms, setTerms] = React.useState("")
   const [log, setLog] = React.useState("")
   const [logLoaded, setLogLoaded] = React.useState(false)
@@ -84,7 +93,7 @@ export function AboutPage() {
           {[snapshot.settings.selection?.asr, snapshot.settings.selection?.translator].map((id) => {
             const m = id ? modelById(snapshot, id) : undefined
             return m?.license && (
-              <SettingRow key={m.id} label={m.label} description={<a href={m.license.url} className="underline underline-offset-2 hover:text-foreground">{m.license.name}</a>}>
+              <SettingRow label={m.label} description={<a href={m.license.url} className="underline underline-offset-2 hover:text-foreground">{m.license.name}</a>}>
                 <span />
               </SettingRow>
             )
@@ -178,9 +187,9 @@ export function AboutPage() {
                 value={termsLang}
                 onChange={setTermsLang}
                 options={[
-                   { value: "en", label: "English" },
-                   { value: "pl", label: "Polski" },
-                   { value: "pl", label: "Polski" },
+                  { value: "en", label: "English" },
+                  { value: "ja", label: "日本語" },
+                  { value: "pl", label: "Polski" },
                 ]}
               />
             </div>

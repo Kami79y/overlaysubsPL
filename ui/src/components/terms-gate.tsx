@@ -60,9 +60,9 @@ export function TermsGate() {
             value={lang}
             onChange={setLang}
             options={[
-             { value: "en", label: "English" },
-             { value: "pl", label: "Polski" },
-             { value: "pl", label: "Polski" },
+              { value: "en", label: "English" },
+              { value: "ja", label: "日本語" },
+              { value: "pl", label: "Polski" },
             ]}
           />
         </div>
@@ -76,7 +76,7 @@ export function TermsGate() {
       <div className="sticky bottom-0 border-t border-border/80 bg-background/95 backdrop-blur">
         <div className="mx-auto flex w-full max-w-[42rem] flex-wrap items-center justify-between gap-3 px-8 py-3">
           <label className="flex min-w-0 cursor-pointer items-start gap-2.5">
-            <Checkbox checked={agreed} onCheckedChange={(v) => setAgreed(v === true)} className="mt-0.5" />
+            <Checkbox checked={agreed} onCheckedChange={(v: boolean) => setAgreed(v === true)} className="mt-0.5" />
             <span className={cn("text-[13px] leading-snug", agreed && "text-foreground")}>{t("terms_agree")}</span>
           </label>
           <Button disabled={!agreed || accepting} onClick={() => void accept()}>
