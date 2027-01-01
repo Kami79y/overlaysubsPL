@@ -1,0 +1,74 @@
+version: 2
+updates:
+  # Rust workspace (root, crates/core, src-tauri) — one Cargo.lock at the root.
+  - package-ecosystem: "cargo"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    open-pull-requests-limit: 5
+    labels:
+      - "dependencies"
+      - "rust"
+    commit-message:
+      prefix: "chore(deps)"
+    ignore:
+      # src-tauri's `windows` has to stay on the version tauri itself uses: `WebviewWindow::hwnd()`
+      # hands out tauri's `HWND`, and a second `windows` version is a different type, so the Windows
+      # build breaks (CI does not compile it, which is how #124's 0.62 -> 0.101 passed). Bump it by
+      # hand, in the same change as the tauri update that moves tauri's `windows`.
+      - dependency-name: "windows"
+    groups:
+      cargo-patch:
+        applies-to: "version-updates"
+        update-types:
+          - "patch"
+      cargo-minor:
+        applies-to: "version-updates"
+        update-types:
+          - "minor"
+
+  # Settings window (ui/) — one package-lock.json in ui/; the root package.json has no dependencies.
+  - package-ecosystem: "npm"
+    directory: "/ui"
+    schedule:
+      interval: "weekly"
+    open-pull-requests-limit: 5
+    labels:
+      - "dependencies"
+      - "javascript"
+    commit-message:
+      prefix: "chore(deps)"
+    groups:
+      npm-patch:
+        applies-to: "version-updates"
+        update-types:
+          - "patch"
+      npm-minor:
+        applies-to: "version-updates"
+        update-types:
+          - "minor"
+
+  # GitHub Actions used by .github/workflows/*.
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    open-pull-requests-limit: 5
+    labels:
+      - "dependencies"
+      - "github-actions"
+    commit-message:
+      prefix: "chore(ci)"
+    ignore:
+      # release.yml pins dtolnay/rust-toolchain to 1.99.0 on purpose (the last Rust with the
+      # build/<crate>-<hash>/out layout that llama-cpp-sys-2 and our DLL/dylib copy steps need;
+      # see the comment there). The action also has branches for Rust versions that are not
+      # released yet (e.g. 1.120.0), so Dependabot proposes bumps that fail at install time.
+      # Update this pin by hand once llama-cpp-rs supports the new layout.
+      - dependency-name: "dtolnay/rust-toolchain"
+    groups:
+      github-actions:
+        applies-to: "version-updates"
+        update-types:
+          - "patch"
+          - "minor"

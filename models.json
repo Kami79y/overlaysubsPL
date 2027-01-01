@@ -1,0 +1,369 @@
+{
+  "models": [
+    {
+      "id": "whisper-large-v3-turbo",
+      "kind": "asr",
+      "label": "Whisper large-v3-turbo",
+      "url": "https://huggingface.co/ggerganov/whisper.cpp/resolve/5359861c739e955e79d9a303bcbc70fb988958b1/ggml-large-v3-turbo.bin",
+      "file": "ggml-large-v3-turbo.bin",
+      "size": 1624555275,
+      "sha256": "1fc70f774d38eb169993ac391eea357ef47c88757ef72ee5943879b7e8e2bc69",
+      "default_for": [
+        "high"
+      ]
+    },
+    {
+      "id": "whisper-large-v3-turbo-q5_0",
+      "kind": "asr",
+      "label": "Whisper large-v3-turbo (Q5_0)",
+      "url": "https://huggingface.co/ggerganov/whisper.cpp/resolve/5359861c739e955e79d9a303bcbc70fb988958b1/ggml-large-v3-turbo-q5_0.bin",
+      "file": "ggml-large-v3-turbo-q5_0.bin",
+      "size": 574041195,
+      "sha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2",
+      "default_for": [
+        "mid"
+      ]
+    },
+    {
+      "id": "whisper-medium-q5_0",
+      "kind": "asr",
+      "label": "Whisper medium (Q5_0)",
+      "url": "https://huggingface.co/ggerganov/whisper.cpp/resolve/5359861c739e955e79d9a303bcbc70fb988958b1/ggml-medium-q5_0.bin",
+      "file": "ggml-medium-q5_0.bin",
+      "size": 539212467,
+      "sha256": "19fea4b380c3a618ec4723c3eef2eb785ffba0d0538cf43f8f235e7b3b34220f",
+      "default_for": [],
+      "langs": ["en", "ja", "ko", "zh", "es", "fr", "de", "it", "pt", "ru", "vi", "th", "id", "ar", "hi", "nl", "pl", "af", "sq", "am", "hy", "as", "az", "bn", "ba", "eu", "be", "bs", "br", "bg", "my", "ca", "hr", "cs", "da", "et", "fo", "tl", "fi", "gl", "ka", "el", "gu", "ht", "ha", "haw", "he", "hu", "is", "jv", "kn", "kk", "km", "lo", "la", "lv", "ln", "lt", "lb", "mk", "mg", "ms", "ml", "mt", "mi", "mr", "mn", "ne", "no", "nn", "oc", "ps", "fa", "pa", "ro", "sa", "sr", "sn", "sd", "si", "sk", "sl", "so", "su", "sw", "sv", "tg", "ta", "tt", "te", "bo", "tr", "tk", "uk", "ur", "uz", "cy", "yi", "yo"]
+    },
+    {
+      "id": "whisper-small",
+      "kind": "asr",
+      "label": "Whisper small",
+      "url": "https://huggingface.co/ggerganov/whisper.cpp/resolve/5359861c739e955e79d9a303bcbc70fb988958b1/ggml-small.bin",
+      "file": "ggml-small.bin",
+      "size": 487601967,
+      "sha256": "1be3a9b2063867b937e64e2ec7483364a79917e157fa98c5d94b5c1fffea987b",
+      "default_for": [
+        "low"
+      ],
+      "langs": ["en", "ja", "ko", "zh", "es", "fr", "de", "it", "pt", "ru", "vi", "th", "id", "ar", "hi", "nl", "pl", "af", "sq", "am", "hy", "as", "az", "bn", "ba", "eu", "be", "bs", "br", "bg", "my", "ca", "hr", "cs", "da", "et", "fo", "tl", "fi", "gl", "ka", "el", "gu", "ht", "ha", "haw", "he", "hu", "is", "jv", "kn", "kk", "km", "lo", "la", "lv", "ln", "lt", "lb", "mk", "mg", "ms", "ml", "mt", "mi", "mr", "mn", "ne", "no", "nn", "oc", "ps", "fa", "pa", "ro", "sa", "sr", "sn", "sd", "si", "sk", "sl", "so", "su", "sw", "sv", "tg", "ta", "tt", "te", "bo", "tr", "tk", "uk", "ur", "uz", "cy", "yi", "yo"]
+    },
+    {
+      "id": "whisper-base",
+      "kind": "asr",
+      "label": "Whisper base",
+      "url": "https://huggingface.co/ggerganov/whisper.cpp/resolve/5359861c739e955e79d9a303bcbc70fb988958b1/ggml-base.bin",
+      "file": "ggml-base.bin",
+      "size": 147951465,
+      "sha256": "60ed5bc3dd14eea856493d334349b405782ddcaf0028d4b5df4088345fba2efe",
+      "default_for": [
+        "cpu"
+      ],
+      "langs": ["en", "ja", "ko", "zh", "es", "fr", "de", "it", "pt", "ru", "vi", "th", "id", "ar", "hi", "nl", "pl", "af", "sq", "am", "hy", "as", "az", "bn", "ba", "eu", "be", "bs", "br", "bg", "my", "ca", "hr", "cs", "da", "et", "fo", "tl", "fi", "gl", "ka", "el", "gu", "ht", "ha", "haw", "he", "hu", "is", "jv", "kn", "kk", "km", "lo", "la", "lv", "ln", "lt", "lb", "mk", "mg", "ms", "ml", "mt", "mi", "mr", "mn", "ne", "no", "nn", "oc", "ps", "fa", "pa", "ro", "sa", "sr", "sn", "sd", "si", "sk", "sl", "so", "su", "sw", "sv", "tg", "ta", "tt", "te", "bo", "tr", "tk", "uk", "ur", "uz", "cy", "yi", "yo"]
+    },
+    {
+      "id": "reazonspeech-k2-v2-int8",
+      "kind": "asr",
+      "label": "ReazonSpeech k2 v2 (int8)",
+      "url": "https://huggingface.co/reazon-research/reazonspeech-k2-v2/resolve/291488c8151be24d7da4bf7af26e533fad96e407/encoder-epoch-99-avg-1.int8.onnx",
+      "file": "reazonspeech-k2-v2-encoder.int8.onnx",
+      "size": 154670139,
+      "sha256": "2c7bd08a8a99f9ddd0d9e458456577b1f6279214e51426f114f9eced44c54e1d",
+      "default_for": [],
+      "engine": {
+        "type": "sherpa",
+        "model_type": "transducer"
+      },
+      "extra": [
+        {
+          "role": "decoder",
+          "url": "https://huggingface.co/reazon-research/reazonspeech-k2-v2/resolve/291488c8151be24d7da4bf7af26e533fad96e407/decoder-epoch-99-avg-1.onnx",
+          "file": "reazonspeech-k2-v2-decoder.onnx",
+          "size": 11767836,
+          "sha256": "58b18211ae06265466bfa17172dab574df94f76c8bcb61a3640c28ba860e4124"
+        },
+        {
+          "role": "joiner",
+          "url": "https://huggingface.co/reazon-research/reazonspeech-k2-v2/resolve/291488c8151be24d7da4bf7af26e533fad96e407/joiner-epoch-99-avg-1.int8.onnx",
+          "file": "reazonspeech-k2-v2-joiner.int8.onnx",
+          "size": 2696970,
+          "sha256": "49cc7ea1d3d35a40a27442db5e89996da64bf0e683a903dce76e99e57a12e4de"
+        },
+        {
+          "role": "tokens",
+          "url": "https://huggingface.co/reazon-research/reazonspeech-k2-v2/resolve/291488c8151be24d7da4bf7af26e533fad96e407/tokens.txt",
+          "file": "reazonspeech-k2-v2-tokens.txt",
+          "size": 45754,
+          "sha256": "2c3ac659818a48a0c04010e0593bbc4d7c8a24a054340b01131499c05fd52def"
+        }
+      ],
+      "langs": [
+        "ja"
+      ],
+      "license": {
+        "name": "Apache-2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0"
+      }
+    },
+    {
+      "id": "kanaria-v1.0-int8",
+      "kind": "asr",
+      "label": "Kanaria v1.0 (int8)",
+      "url": "https://huggingface.co/Parakeet-Inc/kanaria/resolve/3aa46a13011f357e7acb029e1ab0b4fa0986036a/onnx/v1_0/encoder.q8.onnx",
+      "file": "kanaria-v1.0-encoder.q8.onnx",
+      "size": 264416316,
+      "sha256": "462b7554baad4a64ec9272cfe5126904c296c5be7e6ca6ada9aa4709d33af115",
+      "default_for": [],
+      "engine": {
+        "type": "sherpa",
+        "model_type": "transducer"
+      },
+      "extra": [
+        {
+          "role": "decoder",
+          "url": "https://huggingface.co/Parakeet-Inc/kanaria/resolve/3aa46a13011f357e7acb029e1ab0b4fa0986036a/onnx/v1_0/decoder.onnx",
+          "file": "kanaria-v1.0-decoder.onnx",
+          "size": 11796276,
+          "sha256": "c707b1ec5a984187731492ffe7fdcf71d07c3100d00994df95407dd0814b456b"
+        },
+        {
+          "role": "joiner",
+          "url": "https://huggingface.co/Parakeet-Inc/kanaria/resolve/3aa46a13011f357e7acb029e1ab0b4fa0986036a/onnx/v1_0/joiner.onnx",
+          "file": "kanaria-v1.0-joiner.onnx",
+          "size": 10748942,
+          "sha256": "d5adbd7cc44de800307c89b55dfc3f6aa7888b071c553e367618c563d5f9071e"
+        },
+        {
+          "role": "tokens",
+          "url": "https://huggingface.co/Parakeet-Inc/kanaria/resolve/3aa46a13011f357e7acb029e1ab0b4fa0986036a/onnx/v1_0/tokens.txt",
+          "file": "kanaria-v1.0-tokens.txt",
+          "size": 45861,
+          "sha256": "591d1ef10411dda0bda1d01c3d7f17d3e6b9bdf4127b617186fae724fd1ba254"
+        }
+      ],
+      "langs": ["ja"],
+      "license": {
+        "name": "Apache-2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0"
+      }
+    },
+    {
+      "id": "haas-ja-v1.5-int8",
+      "kind": "asr",
+      "label": "Haas-ja v1.5 (int8)",
+      "url": "https://huggingface.co/sakurasui/Haas-ja-v1.5-sherpa-onnx-int8/resolve/a37a9abef13de1d96eaf3723f791f4c03701cb9c/encoder.int8.onnx",
+      "file": "haas-ja-v1.5-encoder.int8.onnx",
+      "size": 879748302,
+      "sha256": "11a61a5faa17362deddd874aeb1c14a5500ef6674d2d195c27f3d8100e420269",
+      "default_for": [],
+      "engine": {
+        "type": "sherpa",
+        "model_type": "nemo_transducer"
+      },
+      "extra": [
+        {
+          "role": "decoder",
+          "url": "https://huggingface.co/sakurasui/Haas-ja-v1.5-sherpa-onnx-int8/resolve/a37a9abef13de1d96eaf3723f791f4c03701cb9c/decoder.onnx",
+          "file": "haas-ja-v1.5-decoder.onnx",
+          "size": 15793936,
+          "sha256": "b0a2ea6c122a44ba4ebaf8eda5f166c7de3598dc81668df8f232c198fa85d717"
+        },
+        {
+          "role": "joiner",
+          "url": "https://huggingface.co/sakurasui/Haas-ja-v1.5-sherpa-onnx-int8/resolve/a37a9abef13de1d96eaf3723f791f4c03701cb9c/joiner.onnx",
+          "file": "haas-ja-v1.5-joiner.onnx",
+          "size": 12158641,
+          "sha256": "2ca1343a85c5d4873fc20ce92f3a6bdfcf881ff2474916a2109f3267b532183b"
+        },
+        {
+          "role": "tokens",
+          "url": "https://huggingface.co/sakurasui/Haas-ja-v1.5-sherpa-onnx-int8/resolve/a37a9abef13de1d96eaf3723f791f4c03701cb9c/tokens.txt",
+          "file": "haas-ja-v1.5-tokens.txt",
+          "size": 28704,
+          "sha256": "ec78b13c5d9f156cf0d5fdbd6b5aec5785680f319c92630c11d5d11b14b83a84"
+        }
+      ],
+      "langs": ["ja"],
+      "license": {
+        "name": "Apache-2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0"
+      }
+    },
+    {
+      "id": "parakeet-ultra-int8",
+      "kind": "asr",
+      "label": "Parakeet Ultra (int8)",
+      "url": "https://huggingface.co/csukuangfj/sherpa-onnx-nemo-parakeet-tdt-0.6b-ultra-int8/resolve/4b0343cafa24552cee726dedd0c36d7aaf97d87d/encoder.int8.onnx",
+      "file": "parakeet-ultra-encoder.int8.onnx",
+      "size": 653312951,
+      "sha256": "11c856ea0e80397aeff33bdb14ff80e7adf67d331da1797626a9c57b16aa1250",
+      "default_for": [],
+      "engine": {
+        "type": "sherpa",
+        "model_type": "nemo_transducer"
+      },
+      "extra": [
+        {
+          "role": "decoder",
+          "url": "https://huggingface.co/csukuangfj/sherpa-onnx-nemo-parakeet-tdt-0.6b-ultra-int8/resolve/4b0343cafa24552cee726dedd0c36d7aaf97d87d/decoder.int8.onnx",
+          "file": "parakeet-ultra-decoder.int8.onnx",
+          "size": 11845274,
+          "sha256": "1fab98fe6c12aded87d2da66272cc9e148d0a0044ce3850a12fe56302ec4a922"
+        },
+        {
+          "role": "joiner",
+          "url": "https://huggingface.co/csukuangfj/sherpa-onnx-nemo-parakeet-tdt-0.6b-ultra-int8/resolve/4b0343cafa24552cee726dedd0c36d7aaf97d87d/joiner.int8.onnx",
+          "file": "parakeet-ultra-joiner.int8.onnx",
+          "size": 6355277,
+          "sha256": "8a71aaccfdba3d451775507a889afd2257d2e754463fd81095a8c8f290f924c2"
+        },
+        {
+          "role": "tokens",
+          "url": "https://huggingface.co/csukuangfj/sherpa-onnx-nemo-parakeet-tdt-0.6b-ultra-int8/resolve/4b0343cafa24552cee726dedd0c36d7aaf97d87d/tokens.txt",
+          "file": "parakeet-ultra-tokens.txt",
+          "size": 93939,
+          "sha256": "d58544679ea4bc6ac563d1f545eb7d474bd6cfa467f0a6e2c1dc1c7d37e3c35d"
+        }
+      ],
+      "langs": ["en", "es", "fr", "de", "it", "pt", "ru", "nl", "pl", "bg", "hr", "cs", "da", "et", "fi", "el", "hu", "lv", "lt", "mt", "ro", "sk", "sl", "sv", "uk"],
+      "license": {
+        "name": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    },
+    {
+      "id": "plamo-3-translate-31b-q4_k_m",
+      "kind": "translator",
+      "label": "PLaMo 3 Translate 31B (Q4_K_M)",
+      "url": "https://huggingface.co/pfnet/plamo-3-translate-31b-GGUF/resolve/7970aee3005211df5d90740a3e009a9b26be4df9/plamo-3-translate-31b-Q4_K_M.gguf",
+      "file": "plamo-3-translate-31b-Q4_K_M.gguf",
+      "size": 19526590304,
+      "sha256": "ae935e91092f67df6254388c510cb89870353055912e452bb9e4923fd4f41071",
+      "default_for": [],
+      "langs": ["en", "ja", "ko", "zh", "es", "fr", "de", "it", "ru", "vi", "th", "id", "ar", "hi", "nl", "pl", "hy", "az", "bn", "eu", "be", "bg", "my", "ca", "hr", "et", "tl", "ka", "gu", "he", "hu", "jv", "kk", "km", "lv", "lt", "ms", "ml", "mr", "ne", "fa", "pa", "sr", "si", "sk", "sl", "sw", "ta", "te", "ur", "uz", "ceb"]
+    },
+    {
+      "id": "plamo-3-translate-8b-q4_k_m",
+      "kind": "translator",
+      "label": "PLaMo 3 Translate 8B (Q4_K_M)",
+      "url": "https://huggingface.co/pfnet/plamo-3-translate-8b-GGUF/resolve/2234f168757f570714b333049c9d018161ec5277/plamo-3-translate-8b-Q4_K_M.gguf",
+      "file": "plamo-3-translate-8b-Q4_K_M.gguf",
+      "size": 5280442080,
+      "sha256": "47a04e86a67bcc352fa186f01159060aae594b73993e1d49dbfc0ef0081d01ad",
+      "default_for": [
+        "high"
+      ],
+      "langs": ["en", "ja", "ko", "zh", "es", "fr", "de", "it", "ru", "vi", "th", "id", "ar", "hi", "nl", "pl", "hy", "az", "bn", "eu", "be", "bg", "my", "ca", "hr", "et", "tl", "ka", "gu", "he", "hu", "jv", "kk", "km", "lv", "lt", "ms", "ml", "mr", "ne", "fa", "pa", "sr", "si", "sk", "sl", "sw", "ta", "te", "ur", "uz", "ceb"]
+    },
+    {
+      "id": "plamo-3-translate-8b-q3_k_m",
+      "kind": "translator",
+      "label": "PLaMo 3 Translate 8B (Q3_K_M)",
+      "url": "https://huggingface.co/pfnet/plamo-3-translate-8b-GGUF/resolve/2234f168757f570714b333049c9d018161ec5277/plamo-3-translate-8b-Q3_K_M.gguf",
+      "file": "plamo-3-translate-8b-Q3_K_M.gguf",
+      "size": 4310214368,
+      "sha256": "b52b510f7bf1d49bff10cc9024518bfd88b78f0bb38d63956f5e7784f573d97b",
+      "default_for": [],
+      "langs": ["en", "ja", "ko", "zh", "es", "fr", "de", "it", "ru", "vi", "th", "id", "ar", "hi", "nl", "pl", "hy", "az", "bn", "eu", "be", "bg", "my", "ca", "hr", "et", "tl", "ka", "gu", "he", "hu", "jv", "kk", "km", "lv", "lt", "ms", "ml", "mr", "ne", "fa", "pa", "sr", "si", "sk", "sl", "sw", "ta", "te", "ur", "uz", "ceb"]
+    },
+    {
+      "id": "plamo-3-translate-2b-q4_k_m",
+      "kind": "translator",
+      "label": "PLaMo 3 Translate 2B (Q4_K_M)",
+      "url": "https://huggingface.co/pfnet/plamo-3-translate-2b-GGUF/resolve/232fbd7916519edecddfdae0beae7e76fe70453f/plamo-3-translate-2b-Q4_K_M.gguf",
+      "file": "plamo-3-translate-2b-Q4_K_M.gguf",
+      "size": 1807199392,
+      "sha256": "f36d0813dd95573a852ab5d76e374c543632d9e292929e922bcdbf7e53b494e0",
+      "default_for": [
+        "mid",
+        "low"
+      ],
+      "langs": ["en", "ja", "ko", "zh", "es", "fr", "de", "it", "ru", "vi", "th", "id", "ar", "hi", "nl", "pl", "hy", "az", "bn", "eu", "be", "bg", "my", "ca", "hr", "et", "tl", "ka", "gu", "he", "hu", "jv", "kk", "km", "lv", "lt", "ms", "ml", "mr", "ne", "fa", "pa", "sr", "si", "sk", "sl", "sw", "ta", "te", "ur", "uz", "ceb"]
+    },
+    {
+      "id": "plamo-3-translate-0.8b-q4_k_m",
+      "kind": "translator",
+      "label": "PLaMo 3 Translate 0.8B (Q4_K_M)",
+      "url": "https://huggingface.co/pfnet/plamo-3-translate-0.8b-GGUF/resolve/dbeb0856cb0b004b484f190bb71dd65876297013/plamo-3-translate-0.8b-Q4_K_M.gguf",
+      "file": "plamo-3-translate-0.8b-Q4_K_M.gguf",
+      "size": 573123200,
+      "sha256": "923b2f28a9856de1b8b3b610a7e59ded0b14d007466fd5dd526e6a9ecaadafdd",
+      "default_for": [
+        "cpu"
+      ],
+      "langs": ["en", "ja", "ko", "zh", "es", "fr", "de", "it", "ru", "vi", "th", "id", "ar", "hi", "nl", "pl", "hy", "az", "bn", "eu", "be", "bg", "my", "ca", "hr", "et", "tl", "ka", "gu", "he", "hu", "jv", "kk", "km", "lv", "lt", "ms", "ml", "mr", "ne", "fa", "pa", "sr", "si", "sk", "sl", "sw", "ta", "te", "ur", "uz", "ceb"]
+    },
+    {
+      "id": "lfm2-350m-enjp-mt-q8_0",
+      "kind": "translator",
+      "label": "LFM2 350M ENJP-MT (Q8_0)",
+      "url": "https://huggingface.co/LiquidAI/LFM2-350M-ENJP-MT-GGUF/resolve/889c88c3d3681b4f342ae210a1d2a1369aba0e10/LFM2-350M-ENJP-MT-Q8_0.gguf",
+      "file": "LFM2-350M-ENJP-MT-Q8_0.gguf",
+      "size": 379215648,
+      "sha256": "261dbe17e21116329b7d131865f4300e3ddfef584999c8bd90ec7e3d199cba7a",
+      "default_for": [],
+      "engine": {
+        "type": "chat",
+        "system": "Translate to {target}.",
+        "user": "{text}"
+      },
+      "langs": [
+        "en",
+        "ja"
+      ],
+      "license": {
+        "name": "LFM Open License v1.0",
+        "url": "https://huggingface.co/LiquidAI/LFM2-350M-ENJP-MT-GGUF/blob/889c88c3d3681b4f342ae210a1d2a1369aba0e10/LICENSE"
+      }
+    },
+    {
+      "id": "hy-mt3-7b-q4_k_m",
+      "kind": "translator",
+      "label": "Hy-MT3 7B (Q4_K_M)",
+      "url": "https://huggingface.co/tencent/Hy-MT3-7B-GGUF/resolve/4447cb3fa166b0a9b7219fe942a7fa979ac46423/Hy-MT3-7B-Q4_K_M.gguf",
+      "file": "Hy-MT3-7B-Q4_K_M.gguf",
+      "size": 5145531232,
+      "sha256": "e08a5098918c6615e1a84fbe714637237bfdc832e17761bdde4bb65878eb17c9",
+      "default_for": [],
+      "engine": {
+        "type": "chat",
+        "user": "Translate the following text into {target}. Note that you should only output the translated result without any additional explanation:\n\n{text}"
+      },
+      "langs": ["en", "ja", "ko", "zh", "es", "fr", "de", "it", "pt", "ru", "vi", "th", "id", "ar", "hi", "nl", "pl", "af", "sq", "am", "hy", "as", "az", "bn", "ba", "eu", "be", "bg", "my", "yue", "ca", "hr", "cs", "da", "et", "tl", "fi", "gl", "ka", "el", "gu", "ht", "he", "hu", "is", "jv", "kn", "kk", "km", "lo", "lv", "lt", "lb", "mk", "mg", "ms", "ml", "mt", "mr", "mn", "ne", "no", "nn", "ps", "fa", "pa", "ro", "sa", "sr", "sd", "si", "sk", "sl", "so", "su", "sw", "sv", "tg", "ta", "tt", "te", "bo", "tr", "tk", "uk", "ur", "uz", "cy", "yi", "ceb", "ckb", "eo", "ga", "kk-arab", "ku", "ky", "mn-mong", "or", "gd", "ug", "war"],
+      "license": {
+        "name": "Apache-2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0"
+      }
+    },
+    {
+      "id": "silero-vad-v6.2.0",
+      "kind": "vad",
+      "label": "Silero VAD v6.2.0",
+      "url": "https://huggingface.co/ggml-org/whisper-vad/resolve/9ffd54a1e1ee413ddf265af9913beaf518d1639b/ggml-silero-v6.2.0.bin",
+      "file": "ggml-silero-v6.2.0.bin",
+      "size": 885098,
+      "sha256": "2aa269b785eeb53a82983a20501ddf7c1d9c48e33ab63a41391ac6c9f7fb6987",
+      "default_for": []
+    },
+    {
+      "id": "3dspeaker-campplus-zh-en-advanced",
+      "kind": "speaker",
+      "label": "3D-Speaker CAM++ (speaker embedding)",
+      "url": "https://huggingface.co/csukuangfj/speaker-embedding-models/resolve/a8055d6daef723a6a4ecf4de233708575bf4994f/3dspeaker_speech_campplus_sv_zh_en_16k-common_advanced.onnx",
+      "file": "3dspeaker_speech_campplus_sv_zh_en_16k-common_advanced.onnx",
+      "size": 28281165,
+      "sha256": "53cab20ba8f2eb2f6e2d89ecc18e88ef3222169b61b4419cbc13666744a4574b",
+      "default_for": []
+    },
+    {
+      "id": "pyannote-segmentation-3.0",
+      "kind": "segmentation",
+      "label": "pyannote segmentation-3.0 (speaker change)",
+      "url": "https://huggingface.co/csukuangfj/sherpa-onnx-pyannote-segmentation-3-0/resolve/9403a6902bb58e3d5ae8c7e77c3422de279db2e0/model.onnx",
+      "file": "pyannote-segmentation-3.0.onnx",
+      "size": 5992913,
+      "sha256": "220ad67ca923bef2fa91f2390c786097bf305bceb5e261d4af67b38e938e1079",
+      "default_for": []
+    }
+  ]
+}
