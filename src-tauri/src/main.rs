@@ -964,10 +964,10 @@ fn export_history(st: State<App>, path: PathBuf, format: String, with_source: bo
 /// OverlaySubs terms. The PLaMo Community License is linked from the terms, not bundled.
 #[tauri::command]
 fn terms_text(lang: String) -> String {
-    if lang == "ja" {
-        include_str!("../../licenses/overlaysubs-terms.ja.txt").to_string()
-    } else {
-        include_str!("../../licenses/overlaysubs-terms.en.txt").to_string()
+    match lang.as_str() {
+        "ja" => include_str!("../../licenses/overlaysubs-terms.ja.txt").to_string(),
+        "pl" => include_str!("../../licenses/overlaysubs-terms.pl.txt").to_string(),
+        _ => include_str!("../../licenses/overlaysubs-terms.en.txt").to_string(),
     }
 }
 
@@ -1335,14 +1335,20 @@ fn main() {
             dock::init(&h);
             dock::refresh(&h);
 
-            let toggle_i = MenuItem::with_id(app, "toggle", "Start / Stop", true, None::<&str>)?;
-            let overlay_i = CheckMenuItem::with_id(app, "overlay", "Show subtitles", true, false, None::<&str>)?;
+            let tray_lang = app.state::<App>().settings.lock().unwrap().ui_lang.clone();
+            let (toggle_label, overlay_label, settings_label, quit_label) = if tray_lang == "pl" {
+                ("Uruchom / zatrzymaj", "Pokaż napisy", "Ustawienia", "Zamknij")
+            } else {
+                ("Start / Stop", "Show subtitles", "Settings", "Quit")
+            };
+            let toggle_i = MenuItem::with_id(app, "toggle", toggle_label, true, None::<&str>)?;
+            let overlay_i = CheckMenuItem::with_id(app, "overlay", overlay_label, true, false, None::<&str>)?;
             *app.state::<App>().overlay_item.lock().unwrap() = Some(overlay_i.clone());
-            let show_i = MenuItem::with_id(app, "show", "Settings", true, None::<&str>)?;
-            let quit_i = MenuItem::with_id(app, "quit", "Quit", true, None::<&str>)?;
+            let show_i = MenuItem::with_id(app, "show", settings_label, true, None::<&str>)?;
+            let quit_i = MenuItem::with_id(app, "quit", quit_label, true, None::<&str>)?;
             TrayIconBuilder::new()
                 .icon(app.default_window_icon().unwrap().clone())
-                .tooltip("OverlaySubs — Built with PLaMo")
+                .tooltip("OverlaySubs")
                 .menu(&Menu::with_items(app, &[&toggle_i, &overlay_i, &show_i, &quit_i])?)
                 .on_menu_event(|app, e| match e.id.as_ref() {
                     "toggle" => toggle(app),

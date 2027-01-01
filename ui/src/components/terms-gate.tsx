@@ -14,7 +14,7 @@ import { cn } from "@/lib/utils"
 export function TermsGate() {
   const { i18n, snapshot, refresh } = useStore()
   const { t } = i18n
-  const [lang, setLang] = React.useState<"en" | "ja">(snapshot.settings.ui_lang === "ja" ? "ja" : "en")
+  const [lang, setLang] = React.useState<"en" | "ja" | "pl">(snapshot.settings.ui_lang === "ja" ? "ja" : snapshot.settings.ui_lang === "pl" ? "pl" : "en")
   const [text, setText] = React.useState("")
   const [agreed, setAgreed] = React.useState(false)
   const [accepting, setAccepting] = React.useState(false)
@@ -62,6 +62,7 @@ export function TermsGate() {
             options={[
               { value: "en", label: "English" },
               { value: "ja", label: "日本語" },
+              { value: "pl", label: "Polski" },
             ]}
           />
         </div>

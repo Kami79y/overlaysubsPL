@@ -1,0 +1,37 @@
+Warunki korzystania z OverlaySubs (wersja 6)
+
+1. Niniejsze warunki
+Aby korzystać z OverlaySubs („Aplikacji”), musisz zaakceptować niniejsze warunki. Jeśli ich nie akceptujesz, nie możesz korzystać z Aplikacji.
+
+2. Licencja Aplikacji
+Kod źródłowy Aplikacji jest udostępniany na licencji MIT. Aplikacja jest dostarczana „w stanie, w jakim jest”, bez jakiejkolwiek gwarancji, wyraźnej ani dorozumianej.
+
+3. Model tłumaczeniowy (PLaMo)
+3.1 Aplikacja pobiera i używa PLaMo 3 Translate, modelu tłumaczeniowego firmy Preferred Networks, Inc. („PFN”).
+3.2 Korzystanie z PLaMo 3 Translate podlega Licencji społecznościowej PLaMo (zmienionej 9 listopada 2026 r.), ustanowionej przez PFN. Licencja jest dostępna pod adresem:
+    https://plamo.preferredai.jp/info/plamo-community-license-en
+3.3 Jeśli używasz PLaMo 3 Translate za pośrednictwem Aplikacji, musisz zapoznać się z tą licencją i jej przestrzegać.
+3.4 Użytek osobisty i akademicki jest bezpłatny. Użytek komercyjny, w tym używanie w firmie lub innej organizacji, wymaga wcześniejszej rejestracji w PFN. Jest on bezpłatny, jeśli przychód lub sprzedaż Twoja albo podmiotów z Tobą powiązanych w ostatnim roku obrotowym nie przekroczyły 1 miliarda jenów; powyżej tego progu wymagana jest odrębna umowa licencyjna z PFN.
+3.5 Zgodnie z licencją publikowanie przetłumaczonych napisów nie wymaga podania informacji o autorstwie. W przypadku książek, artykułów naukowych i podobnych publikacji długiej formy należy wskazać, że do tłumaczenia użyto PLaMo. Jeśli rozpowszechniasz dane napisów (na przykład jako zbiór danych), zaznacz, że licencja ma zastosowanie do każdego modelu wytrenowanego na tych danych.
+
+4. Inne modele
+4.1 Whisper (OpenAI, licencja MIT) do rozpoznawania mowy oraz Silero VAD (licencja MIT) do wykrywania aktywności głosowej podlegają własnym licencjom.
+4.2 W Aplikacji możesz również wybrać inne modele tłumaczenia i rozpoznawania mowy. Każdy z nich podlega własnej licencji, której nazwę i odnośnik Aplikacja pokazuje na ekranie Informacje, gdy dany model jest wybrany.
+4.3 Jeśli używasz modelu, o którym mowa w punkcie 4.2, musisz zapoznać się z jego licencją i jej przestrzegać.
+4.4 Możesz również wybrać usługę API w chmurze, w której masz konto, do rozpoznawania mowy lub tłumaczenia. Jej warunki i opłaty ustalasz z jej dostawcą.
+
+5. Napisy i tłumaczenia
+5.1 Napisy są wynikiem automatycznej transkrypcji i tłumaczenia maszynowego, dlatego mogą zawierać błędy. Jeśli dokładność ma znaczenie, zweryfikuj je samodzielnie.
+5.2 Jeśli publikujesz lub rozpowszechniasz napisy, przestrzegaj praw autorskich do materiału źródłowego oraz warunków korzystania z platformy.
+
+6. Prywatność
+6.1 Domyślnie dźwięk, transkrypcje i tłumaczenia są przetwarzane wyłącznie na Twoim urządzeniu i nigdy nie są wysyłane na zewnątrz. Aplikacja nie korzysta z telemetrii.
+6.2 Tylko jeśli wybierzesz usługę API w chmurze do rozpoznawania mowy lub tłumaczenia, Aplikacja wysyła dane potrzebne do danego etapu na wskazany przez Ciebie serwer: w przypadku rozpoznawania mowy — dźwięk, glosariusz i poprzedni napis; w przypadku tłumaczenia — rozpoznany tekst, poprzednie napisy wraz z tłumaczeniami, temat i glosariusz. Sposób przetwarzania danych przez ten serwer określa jego dostawca.
+6.3 Aplikacja przechowuje klucz API w systemowym magazynie danych uwierzytelniających i wysyła go wyłącznie do serwera, dla którego został zapisany.
+6.4 Pozostała komunikacja sieciowa obejmuje wyłącznie pobieranie modeli (z Hugging Face), anonimowe zapytania do API GitHub w celu sprawdzenia, czy jest dostępna nowsza wersja oraz — jeśli nie wyłączysz tej opcji — pobranie instalatora tej wersji z GitHub. Żadna z tych czynności nie wysyła danych konta, tokenu ani danych osobowych; jeśli się nie powiedzie, nic się nie dzieje.
+
+7. Wyłączenie odpowiedzialności
+Twórcy nie ponoszą odpowiedzialności za jakiekolwiek szkody wynikające z korzystania z Aplikacji.
+
+8. Zmiany
+Jeśli niniejsze warunki ulegną zmianie, przy następnym uruchomieniu Aplikacja poprosi Cię o ponowną akceptację.

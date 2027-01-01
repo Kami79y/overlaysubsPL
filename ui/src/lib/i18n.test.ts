@@ -1,7 +1,7 @@
 import { readFileSync } from "node:fs"
 import { describe, expect, it } from "vitest"
 import registry from "../../../models.json"
-import { I18N, LANGS, TARGET_LANGS, translationLang } from "../../shared/i18n.js"
+import { I18N, LANGS, TARGET_LANGS, detectUiLang, translationLang } from "../../shared/i18n.js"
 
 /**
  * The overlay and the settings window share one dictionary. A key that exists in one language but
@@ -12,13 +12,21 @@ describe("shared strings", () => {
   const languages = Object.keys(I18N)
   const base = languages[0]
 
-  it("ships the four languages the UI offers", () => {
-    expect(languages.sort()).toEqual(["en", "ja", "zh-hans", "zh-hant"])
+  it("ships the five languages the UI offers", () => {
+    expect(languages.sort()).toEqual(["en", "ja", "pl", "zh-hans", "zh-hant"])
   })
 
   it.each(languages.filter((l) => l !== base))("has every %s key that %s has", (lang) => {
     const missing = Object.keys(I18N[base]).filter((key) => !(key in I18N[lang]))
     expect(missing, `missing in ${lang}`).toEqual([])
+  })
+})
+
+
+describe("UI language detection", () => {
+  it("detects Polish Windows/browser locales", () => {
+    expect(detectUiLang(["pl-PL", "en-US"])).toBe("pl")
+    expect(detectUiLang(["en-US", "pl-PL"])).toBe("en")
   })
 })
 

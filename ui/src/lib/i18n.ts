@@ -1,6 +1,6 @@
 import { COMMON_LANGS, I18N, LANGS, TARGET_LANGS, detectUiLang, translationLang, PLAMO_LICENSE_URLS } from "../../shared/i18n.js"
 
-export type UiLang = "en" | "ja" | "zh-hant" | "zh-hans"
+export type UiLang = "en" | "ja" | "zh-hant" | "zh-hans" | "pl"
 
 export interface I18n {
   t: (key: string) => string
@@ -12,6 +12,7 @@ export interface I18n {
 const STRINGS = I18N as Record<string, Record<string, string>>
 
 export const UI_LANGS: { value: UiLang; label: string }[] = [
+  { value: "pl", label: "Polski" },
   { value: "en", label: "English" },
   { value: "ja", label: "日本語" },
   { value: "zh-hant", label: "繁體中文" },
